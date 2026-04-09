@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mukyala Poultry Farmers Uganda Limited">
+  <rect width="64" height="64" rx="16" fill="#163C26" />
+  <path d="M32 10c10.5 0 19 8.5 19 19 0 10.2-8.1 18.5-18.2 18.9V54H22V36.2c0-14.5 7.1-26.2 10-26.2Z" fill="#F7F4EC"/>
+  <circle cx="38" cy="22" r="2.3" fill="#163C26"/>
+  <path d="M41.5 16.3 37 18.6l1.1-4.4 3.4 2.1Z" fill="#C7902E"/>
+  <path d="M21 49h23" stroke="#C7902E" stroke-width="3" stroke-linecap="round"/>
+</svg>
+
